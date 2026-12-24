@@ -1,13 +1,12 @@
 <div align="center">
   <img src="docs/boo.gif" width="864" alt="Boo chases a mint spark and peeks over the letters BOO">
   <p><strong>A little ghost who lives on your Windows desktop.</strong></p>
+  <p>
+    <a href="https://github.com/0xvoid0000/Boo/releases/latest/download/Boo.exe"><img src="https://img.shields.io/badge/Download_Boo-Windows_x64-FF9D52?style=for-the-badge" alt="Download Boo.exe for Windows x64"></a>
+    <a href="https://github.com/0xvoid0000/Boo/releases/latest"><img src="https://img.shields.io/github/v/release/0xvoid0000/Boo?style=for-the-badge&color=70E6B5" alt="Latest release"></a>
+    <a href="https://github.com/0xvoid0000/Boo/releases"><img src="https://img.shields.io/github/downloads/0xvoid0000/Boo/total?style=for-the-badge&color=BCA7EE" alt="Release downloads"></a>
+  </p>
 </div>
-
-<p align="center">
-  <a href="https://github.com/0xvoid0000/Boo/releases/latest/download/Boo.exe">
-    <img src="https://img.shields.io/badge/Download_Boo-Windows_x64-FF9D52?style=for-the-badge&logo=windows&logoColor=white" alt="Download Boo">
-  </a>
-</p>
 
 Boo likes sitting on windows, chasing the cursor and falling asleep in inconvenient places. Close the window he's sleeping on and he wakes up as he falls.
 
@@ -15,7 +14,7 @@ He can also carry files between apps and open your favourite shortcuts.
 
 ## Getting started
 
-Download **Boo.exe** from the Releases section and run it on Windows x64. Give it a few seconds to unpack. Look for the orange ghost in the system tray. Right-click the icon for settings, tricks or **Quit**.
+Download [**Boo.exe**](https://github.com/0xvoid0000/Boo/releases/latest/download/Boo.exe) from [Releases](https://github.com/0xvoid0000/Boo/releases) and run it on Windows x64. Give it a few seconds to unpack. Look for the orange ghost in the system tray. Right-click the icon for settings, tricks or **Quit**.
 
 If you're running from source, see [Build and run](BUILD.md).
 
