@@ -3,6 +3,12 @@
   <p><strong>A little ghost who lives on your Windows desktop.</strong></p>
 </div>
 
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME/Boo/releases/latest/download/Boo.exe">
+    <img src="https://img.shields.io/badge/Download_Boo-Windows_x64-FF9D52?style=for-the-badge&logo=windows&logoColor=white" alt="Download Boo">
+  </a>
+</p>
+
 Boo likes sitting on windows, chasing the cursor and falling asleep in inconvenient places. Close the window he's sleeping on and he wakes up as he falls.
 
 He can also carry files between apps and open your favourite shortcuts.
