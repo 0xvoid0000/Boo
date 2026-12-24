@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent !important;
+  letter-spacing: 0;
+}
+
+/* Canvas initially hidden */
+canvas {
+  opacity: 0 !important;
+  transition: opacity 2s ease-in;
+  background: transparent !important;
+}
+
+canvas.fade-in {
+  opacity: 1 !important;
+}
+
+/* Tiny floating sleep signals stay outside the bloom pass. */
+.wisps {
+  position: absolute;
+  left: calc(50% + 10px);
+  top: calc(50% - 15px);
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .2s;
+}
+.wisps.asleep { opacity: 1; }
+.wisps span {
+  position: absolute;
+  font: bold 10px/1 "Segoe UI", sans-serif;
+  color: #ffd48b;
+  text-shadow: 0 1px 2px #502308, 0 0 4px #ff731b;
+  animation: drift 3.3s infinite ease-out;
+  animation-play-state: paused;
+}
+.wisps.asleep span { animation-play-state: running; }
+.wisps span:nth-child(2) { animation-delay: -1.1s; }
+.wisps span:nth-child(3) { animation-delay: -2.2s; }
+@keyframes drift {
+  0% { opacity: 0; transform: translate(0, 0) scale(.6); }
+  20% { opacity: 1; }
+  55% { opacity: .95; transform: translate(11px,-19px) rotate(12deg); }
+  100% { opacity: 0; transform: translate(16px,-41px) rotate(-12deg) scale(1.25); }
+}
+
+.reminder {
+  position: absolute;
+  left: calc(50% + 9px);
+  bottom: calc(50% + 15px);
+  z-index: 4;
+  pointer-events: none;
+  opacity: 0;
+  background: #fff0ca;
+  color: #392e55;
+  padding: 1px 5px;
+  box-shadow: 0 2px #392e55, 0 -2px #392e55, 2px 0 #392e55, -2px 0 #392e55;
+  font: bold 14px/15px Consolas, monospace;
+  transform-origin: bottom left;
+}
+.reminder::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  bottom: -4px;
+  width: 4px;
+  height: 4px;
+  background: #fff0ca;
+  box-shadow: -2px 2px #392e55;
+}
