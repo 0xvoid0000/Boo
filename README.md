@@ -4,7 +4,7 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME/Boo/releases/latest/download/Boo.exe">
+  <a href="https://github.com/0xvoid0000/Boo/releases/latest/download/Boo.exe">
     <img src="https://img.shields.io/badge/Download_Boo-Windows_x64-FF9D52?style=for-the-badge&logo=windows&logoColor=white" alt="Download Boo">
   </a>
 </p>
